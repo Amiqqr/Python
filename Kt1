@@ -1,0 +1,15 @@
+text = input()
+
+i = 0
+while i < len(text) + 4:
+    print('*', end='')
+    i += 1
+print()
+
+print('*' + text + '*')
+
+i = 0
+while i < len(text) + 4:
+    print('*', end='')
+    i += 1
+print()
